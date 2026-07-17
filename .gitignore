@@ -1,0 +1,18 @@
+# Archivos generados por Dart
+.dart_tool/
+.packages
+.pub/
+
+# Dependencias descargadas
+pubspec.lock
+
+# Archivos de IDE
+.idea/
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
